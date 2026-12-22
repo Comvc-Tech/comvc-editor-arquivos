@@ -1,7 +1,8 @@
-# Editor COM VC — arquivos
+# Editor COM VC — versão de venda
 
-Arquivos do Editor COM VC (editor de Reels que roda no Claude). A skill
-`comvc-editor` baixa esta pasta e publica o editor na conta de quem a instala.
+Cópia de segurança dos arquivos da versão de venda do Editor COM VC
+(editor de Reels que roda no Claude). Quem compra usa pelo link público;
+os dados de cada pessoa ficam no navegador dela.
 
 - `app/` — o editor completo (código, modelos, LUTs e efeitos de fábrica).
 - `app/LICENCAS.txt` — créditos e licenças de terceiros.
