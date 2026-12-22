@@ -1,0 +1,1 @@
+function deBase64(s){if(Uint8Array.fromBase64)return Uint8Array.fromBase64(s);const n=s.length,u=new Uint8Array(n/4*3-(s.endsWith('==')?2:s.endsWith('=')?1:0));const P=1<<20;for(let i=0,o=0;i<n;i+=P){const b=atob(s.slice(i,i+P));for(let k=0;k<b.length;k++)u[o++]=b.charCodeAt(k)}return u}

@@ -1,0 +1,29 @@
+Editor COM VC — créditos e licenças de terceiros
+
+Este editor usa os componentes abaixo. Os modelos e bibliotecas continuam
+sob as licenças dos seus autores.
+
+MODELOS
+- Transcrição (modelo/voz-*.json, modelo/tokens.json): NVIDIA NeMo
+  stt_pt_fastconformer_hybrid_large_pc, ramo CTC, quantizado em int8.
+  Licença CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/).
+  Autoria: NVIDIA. Alteração: convertido para ONNX e quantizado.
+- Quem fala (modelo/quem.json): CAM++, 3D-Speaker (Alibaba DAMO Academy).
+  Licença Apache 2.0.
+- Recorte de pessoa (modelo/pessoa.json): MediaPipe Selfie Segmentation
+  (Google). Licença Apache 2.0. Alteração: convertido de TFLite para ONNX.
+
+BIBLIOTECAS
+- onnxruntime-web (lib/ort*.js, lib/ort.wasm): Microsoft, licença MIT.
+- Mediabunny (lib/mediabunny.js): Vanilagy, licença MPL-2.0.
+- PDF.js (lib/pdf*.js): Mozilla, licença Apache 2.0.
+- fflate (lib/fflate.js): 101arrowz, licença MIT.
+- three.js r128 (carregado do cdnjs): licença MIT.
+
+CONTEÚDO DE FÁBRICA
+- LUTs de fábrica (sons/lut/l00.png): geradas pela COM VC a partir das
+  curvas públicas dos fabricantes de câmera, com colour-science (BSD).
+- Efeitos sonoros de fábrica (sons/ef/p01.mp3): sintetizados pela COM VC.
+
+Músicas, efeitos, LUTs e logos que a pessoa envia são dela e ficam só na
+página dela.
